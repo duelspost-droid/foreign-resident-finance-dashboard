@@ -337052,6 +337052,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "계",
+    "value": 1801.8,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "계",
     "value": 929.1,
@@ -337111,6 +337119,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "계",
     "value": 1185.2,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "계",
+    "value": 1250.3,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -337180,6 +337196,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "계",
+    "value": 1180.4,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "계",
     "value": 371.7,
@@ -337239,6 +337263,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "계",
     "value": 507.1,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "계",
+    "value": 551.5,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -337308,6 +337340,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "계",
+    "value": 69.4,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "계",
     "value": 68,
@@ -337365,6 +337405,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2025",
+    "category": "계",
+    "value": 65.5,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
     "category": "계",
     "value": 65.5,
     "sourceId": "kosis_foreigner_economic_activity",
@@ -337436,6 +337484,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "비전문취업(E-9)",
+    "value": 332.5,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "비전문취업(E-9)",
     "value": 262.3,
@@ -337495,6 +337551,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "비전문취업(E-9)",
     "value": 320.9,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "비전문취업(E-9)",
+    "value": 332.4,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -337564,6 +337628,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "비전문취업(E-9)",
+    "value": 331.9,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2019",
     "category": "비전문취업(E-9)",
     "value": 0.2,
@@ -337597,6 +337669,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2023",
+    "category": "비전문취업(E-9)",
+    "value": 0.1,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
     "category": "비전문취업(E-9)",
     "value": 0.1,
     "sourceId": "kosis_foreigner_economic_activity",
@@ -337668,6 +337748,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "비전문취업(E-9)",
+    "value": 100,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "비전문취업(E-9)",
     "value": 99.9,
@@ -337727,6 +337815,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "비전문취업(E-9)",
     "value": 99.9,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "비전문취업(E-9)",
+    "value": 99.8,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -337796,6 +337892,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "방문취업(H-2)",
+    "value": 30.7,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "방문취업(H-2)",
     "value": 179.8,
@@ -337855,6 +337959,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "방문취업(H-2)",
     "value": 59,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "방문취업(H-2)",
+    "value": 25,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -337924,6 +338036,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "방문취업(H-2)",
+    "value": 22.8,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "방문취업(H-2)",
     "value": 29.9,
@@ -337983,6 +338103,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "방문취업(H-2)",
     "value": 13.9,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "방문취업(H-2)",
+    "value": 5.8,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -338052,6 +338180,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "방문취업(H-2)",
+    "value": 81.4,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "방문취업(H-2)",
     "value": 81.3,
@@ -338111,6 +338247,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "방문취업(H-2)",
     "value": 74.1,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "방문취업(H-2)",
+    "value": 74.3,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -338180,6 +338324,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "전문인력(E-1~E-7)",
+    "value": 95.7,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "전문인력(E-1~E-7)",
     "value": 36.9,
@@ -338239,6 +338391,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "전문인력(E-1~E-7)",
     "value": 81.9,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "전문인력(E-1~E-7)",
+    "value": 95,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -338308,6 +338468,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "전문인력(E-1~E-7)",
+    "value": 95,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "전문인력(E-1~E-7)",
     "value": 0.3,
@@ -338359,6 +338527,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "전문인력(E-1~E-7)",
     "value": 0.2,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "전문인력(E-1~E-7)",
+    "value": 0.7,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -338428,6 +338604,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "전문인력(E-1~E-7)",
+    "value": 99.3,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "전문인력(E-1~E-7)",
     "value": 98.4,
@@ -338487,6 +338671,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "전문인력(E-1~E-7)",
     "value": 99.4,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "전문인력(E-1~E-7)",
+    "value": 99.3,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -338556,6 +338748,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "유학생(D-2 D-4-1 D-4-7)",
+    "value": 282.8,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "유학생(D-2 D-4-1 D-4-7)",
     "value": 25.3,
@@ -338615,6 +338815,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "유학생(D-2 D-4-1 D-4-7)",
     "value": 68.2,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "유학생(D-2 D-4-1 D-4-7)",
+    "value": 82.7,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -338684,6 +338892,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "유학생(D-2 D-4-1 D-4-7)",
+    "value": 68,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "유학생(D-2 D-4-1 D-4-7)",
     "value": 96.1,
@@ -338743,6 +338959,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "유학생(D-2 D-4-1 D-4-7)",
     "value": 168,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "유학생(D-2 D-4-1 D-4-7)",
+    "value": 200.1,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -338812,6 +339036,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "유학생(D-2 D-4-1 D-4-7)",
+    "value": 29.2,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "유학생(D-2 D-4-1 D-4-7)",
     "value": 16.2,
@@ -338871,6 +339103,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "유학생(D-2 D-4-1 D-4-7)",
     "value": 23.5,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "유학생(D-2 D-4-1 D-4-7)",
+    "value": 24,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -338940,6 +339180,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "재외동포(F-4)",
+    "value": 439,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "재외동포(F-4)",
     "value": 211.6,
@@ -338999,6 +339247,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "재외동포(F-4)",
     "value": 273,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "재외동포(F-4)",
+    "value": 291.3,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -339068,6 +339324,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "재외동포(F-4)",
+    "value": 272.9,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "재외동포(F-4)",
     "value": 95,
@@ -339127,6 +339391,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "재외동포(F-4)",
     "value": 136.8,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "재외동포(F-4)",
+    "value": 147.7,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -339196,6 +339468,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "재외동포(F-4)",
+    "value": 66.4,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "재외동포(F-4)",
     "value": 64.9,
@@ -339255,6 +339535,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "재외동포(F-4)",
     "value": 61.8,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "재외동포(F-4)",
+    "value": 62.2,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -339324,6 +339612,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "영주(F-5)",
+    "value": 174.6,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "영주(F-5)",
     "value": 83,
@@ -339383,6 +339679,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "영주(F-5)",
     "value": 130.1,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "영주(F-5)",
+    "value": 141.9,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -339452,6 +339756,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "영주(F-5)",
+    "value": 137.4,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "영주(F-5)",
     "value": 21.1,
@@ -339511,6 +339823,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "영주(F-5)",
     "value": 32.5,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "영주(F-5)",
+    "value": 32.7,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -339580,6 +339900,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "영주(F-5)",
+    "value": 81.3,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "영주(F-5)",
     "value": 75.6,
@@ -339644,8 +339972,16 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "영주(F-5)",
+    "value": 78.7,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 108.6,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339653,7 +339989,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2019",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 109.7,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339661,7 +339997,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2020",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 121.5,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339669,7 +340005,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2021",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 127,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339677,7 +340013,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2022",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 122.7,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339685,7 +340021,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2023",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 120.1,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339693,7 +340029,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2024",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 122,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339701,15 +340037,23 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2025",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 127.8,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "결혼이민(F-6 구 F-2-1)",
+    "value": 132.9,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 63,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339717,7 +340061,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2019",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 59.4,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339725,7 +340069,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2020",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 67.2,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339733,7 +340077,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2021",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 69.5,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339741,7 +340085,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2022",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 72.5,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339749,7 +340093,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2023",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 74.4,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339757,7 +340101,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2024",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 75.7,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339765,15 +340109,23 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2025",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 83,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "결혼이민(F-6 구 F-2-1)",
+    "value": 82.2,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 60.1,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339781,7 +340133,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2019",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 56.2,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339789,7 +340141,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2020",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 61.9,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339797,7 +340149,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2021",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 64.3,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339805,7 +340157,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2022",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 67.9,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339813,7 +340165,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2023",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 70.3,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339821,7 +340173,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2024",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 71.6,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339829,15 +340181,23 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2025",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 77.3,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "결혼이민(F-6 구 F-2-1)",
+    "value": 77.8,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 45.6,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339845,7 +340205,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2019",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 50.4,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339853,7 +340213,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2020",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 54.3,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339861,7 +340221,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2021",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 57.6,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339869,7 +340229,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2022",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 50.2,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339877,7 +340237,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2023",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 45.7,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339885,7 +340245,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2024",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 46.3,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339893,15 +340253,23 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2025",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 44.8,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "결혼이민(F-6 구 F-2-1)",
+    "value": 50.7,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 58,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339909,7 +340277,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2019",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 54.1,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339917,7 +340285,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2020",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 55.3,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339925,7 +340293,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2021",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 54.7,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339933,7 +340301,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2022",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 59.1,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339941,7 +340309,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2023",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 61.9,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339949,7 +340317,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2024",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 62,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339957,15 +340325,23 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2025",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 64.9,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "결혼이민(F-6 구 F-2-1)",
+    "value": 61.9,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 55.3,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339973,7 +340349,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2019",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 51.2,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339981,7 +340357,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2020",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 50.9,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339989,7 +340365,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2021",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 50.6,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -339997,7 +340373,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2022",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 55.3,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -340005,7 +340381,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2023",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 58.5,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -340013,7 +340389,7 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2024",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 58.7,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
@@ -340021,8 +340397,16 @@ export const realEconActivity: readonly RealEconActivity[] = [
   },
   {
     "period": "2025",
-    "category": "결혼이민(F-6 F-2-1)",
+    "category": "결혼이민(F-6 구 F-2-1)",
     "value": 60.5,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "결혼이민(F-6 구 F-2-1)",
+    "value": 58.5,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -340092,6 +340476,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "기타",
+    "value": 313.6,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "기타",
     "value": 67.2,
@@ -340151,6 +340543,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "기타",
     "value": 169.1,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "기타",
+    "value": 199.9,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -340220,6 +340620,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "기타",
+    "value": 174.5,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "기타",
     "value": 83.7,
@@ -340279,6 +340687,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "기타",
     "value": 110.8,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "기타",
+    "value": 113.8,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -340348,6 +340764,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "title": "체류자격별 경제활동인구(외국인)"
   },
   {
+    "period": "2026",
+    "category": "기타",
+    "value": 63.7,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
     "period": "2018",
     "category": "기타",
     "value": 38.3,
@@ -340407,6 +340831,14 @@ export const realEconActivity: readonly RealEconActivity[] = [
     "period": "2025",
     "category": "기타",
     "value": 51.3,
+    "sourceId": "kosis_foreigner_economic_activity",
+    "provider": "KOSIS(통계청 이민자체류실태조사)",
+    "title": "체류자격별 경제활동인구(외국인)"
+  },
+  {
+    "period": "2026",
+    "category": "기타",
+    "value": 55.6,
     "sourceId": "kosis_foreigner_economic_activity",
     "provider": "KOSIS(통계청 이민자체류실태조사)",
     "title": "체류자격별 경제활동인구(외국인)"
@@ -347104,24 +347536,24 @@ export const realUniversityStats: readonly RealUniversityStat[] = [
 // ── 외국인 금융/소득(임금·고용계약)·EPS 도입·유학생 국적/학위 (KOSIS, 2026-06-16 추가) ──
 // financial-insights·universities·nationalities·홈 KPI가 사용.
 export const realForeignWage = {
-  "latestYear": 2025,
+  "latestYear": 2026,
   "unit": "천명",
   "distribution": [
     {
       "band": "100만원 미만",
-      "value": 39.9
+      "value": 44.7
     },
     {
       "band": "100만원 이상 ~ 200만원 미만",
-      "value": 94.7
+      "value": 106
     },
     {
       "band": "200만원 이상 ~ 300만원 미만",
-      "value": 525.6
+      "value": 552.6
     },
     {
       "band": "300만원 이상",
-      "value": 386.8
+      "value": 413.3
     }
   ],
   "trend": [
@@ -347164,41 +347596,45 @@ export const realForeignWage = {
     {
       "year": 2025,
       "value": 1047
+    },
+    {
+      "year": 2026,
+      "value": 1116.6
     }
   ]
 } as const;
 
 export const realForeignContract = {
-  "latestYear": 2025,
+  "latestYear": 2026,
   "unit": "천명",
   "distribution": [
     {
       "band": "정했음",
-      "value": 613.5
+      "value": 655.7
     },
     {
       "band": "- 1개월 미만",
-      "value": 67.8
+      "value": 58.6
     },
     {
       "band": "- 1개월 이상 ~ 1년 미만",
-      "value": 141.9
+      "value": 166.4
     },
     {
       "band": "- 1년 이상 ~ 2년 미만",
-      "value": 124.7
+      "value": 152.1
     },
     {
       "band": "- 2년 이상 ~ 3년 미만",
-      "value": 91.1
+      "value": 92.6
     },
     {
       "band": "- 3년 이상",
-      "value": 188.1
+      "value": 186
     },
     {
       "band": "정하지 않았음",
-      "value": 433.5
+      "value": 460.9
     }
   ],
   "trend": [
@@ -347237,6 +347673,10 @@ export const realForeignContract = {
     {
       "year": 2025,
       "value": 1047
+    },
+    {
+      "year": 2026,
+      "value": 1116.6
     }
   ]
 } as const;
@@ -347601,28 +348041,28 @@ export const realKediStudentRegion = {
 // ── 외국인 종사상지위·산업별 취업·연령별 경제활동 (KOSIS 이민자체류실태조사, 2026-06-16 추가) ──
 // financial-insights가 사용 (소득 안정성·업종·연령 세그먼트).
 export const realForeignEmploymentStatus = {
-  "latestYear": 2025,
+  "latestYear": 2026,
   "unit": "천명",
   "distribution": [
     {
       "status": "상용근로자",
-      "value": 683.8
+      "value": 733.4
     },
     {
       "status": "임시 · 일용근로자",
-      "value": 363.2
+      "value": 383.2
     },
     {
       "status": "고용원 있는 자영업자",
-      "value": 18.2
+      "value": 19.5
     },
     {
       "status": "고용원 없는 자영업자",
-      "value": 37.7
+      "value": 36.1
     },
     {
       "status": "무급가족종사자",
-      "value": 6.3
+      "value": 8.2
     }
   ],
   "trend": [
@@ -347665,41 +348105,45 @@ export const realForeignEmploymentStatus = {
     {
       "year": 2025,
       "value": 1109.3
+    },
+    {
+      "year": 2026,
+      "value": 1180.4
     }
   ],
-  "wageWorkers": 1047,
-  "regular": 683.8,
-  "total": 1109.3,
-  "regularShare": 61.6
+  "wageWorkers": 1116.6,
+  "regular": 733.4,
+  "total": 1180.4,
+  "regularShare": 62.1
 } as const;
 
 export const realForeignIndustry = {
-  "latestYear": 2025,
+  "latestYear": 2026,
   "unit": "천명",
   "distribution": [
     {
       "industry": "광업·제조업",
-      "value": 497.7
+      "value": 523.4
     },
     {
-      "industry": "도소매·숙박·음식",
-      "value": 226.3
+      "industry": "도소매·숙박·음식점업",
+      "value": 241.2
     },
     {
-      "industry": "사업·개인·공공서비스",
-      "value": 148.3
-    },
-    {
-      "industry": "건설업",
-      "value": 107
+      "industry": "사업·개인·공공서비스업",
+      "value": 159.3
     },
     {
       "industry": "농림어업",
-      "value": 100.3
+      "value": 125.1
     },
     {
-      "industry": "전기·운수·통신·금융",
-      "value": 29.7
+      "industry": "건설업",
+      "value": 101.9
+    },
+    {
+      "industry": "전기·운수·통신·금융업",
+      "value": 29.5
     }
   ],
   "trend": [
@@ -347742,48 +348186,52 @@ export const realForeignIndustry = {
     {
       "year": 2025,
       "value": 1109.3
+    },
+    {
+      "year": 2026,
+      "value": 1180.4
     }
   ]
 } as const;
 
 export const realForeignAgeActivity = {
-  "latestYear": 2025,
+  "latestYear": 2026,
   "unit": "천명",
   "distribution": [
     {
       "ageBand": "15∼29세",
-      "employed": 285.4,
-      "economicallyActive": 313.8,
-      "participationRate": 60.1,
-      "employmentRate": 54.6
+      "employed": 309.4,
+      "economicallyActive": 339,
+      "participationRate": 58.2,
+      "employmentRate": 53.1
     },
     {
       "ageBand": "30∼39세",
-      "employed": 368.2,
-      "economicallyActive": 384.7,
-      "participationRate": 82.7,
-      "employmentRate": 79.1
+      "employed": 391.4,
+      "economicallyActive": 406.5,
+      "participationRate": 82.8,
+      "employmentRate": 79.7
     },
     {
       "ageBand": "40∼49세",
-      "employed": 207.6,
-      "economicallyActive": 220.6,
-      "participationRate": 82.8,
-      "employmentRate": 77.9
+      "employed": 223,
+      "economicallyActive": 234.1,
+      "participationRate": 81.5,
+      "employmentRate": 77.6
     },
     {
       "ageBand": "50∼59세",
-      "employed": 149.7,
-      "economicallyActive": 157.8,
-      "participationRate": 74,
-      "employmentRate": 70.2
+      "employed": 147.9,
+      "economicallyActive": 154.4,
+      "participationRate": 74.6,
+      "employmentRate": 71.4
     },
     {
       "ageBand": "60세 이상",
-      "employed": 98.4,
-      "economicallyActive": 108.3,
-      "participationRate": 48.1,
-      "employmentRate": 43.7
+      "employed": 108.6,
+      "economicallyActive": 116.2,
+      "participationRate": 49.7,
+      "employmentRate": 46.4
     }
   ]
 } as const;
@@ -347979,20 +348427,20 @@ export const realBopTransferIncome = {
 export const realExchangeRate = {
   "latest": {
     "usd": {
-      "date": "20261218",
-      "value": 1349.9
+      "date": "20261221",
+      "value": 1340.9
     },
     "cny": {
-      "date": "20261218",
-      "value": 200.75
+      "date": "20261221",
+      "value": 200.28
     },
     "jpy": {
-      "date": "20261218",
-      "value": 835.72
+      "date": "20261221",
+      "value": 828.87
     },
     "eur": {
-      "date": "20261218",
-      "value": 1448.31
+      "date": "20261221",
+      "value": 1431.01
     }
   },
   "monthly": [
@@ -348159,10 +348607,10 @@ export const realExchangeRate = {
     },
     {
       "month": "2026-12",
-      "usd": 1349.9,
-      "cny": 200.75,
-      "jpy": 835.72,
-      "eur": 1448.31
+      "usd": 1340.9,
+      "cny": 200.28,
+      "jpy": 828.87,
+      "eur": 1431.01
     }
   ]
 } as const;
@@ -348306,11 +348754,20 @@ export const realForeignLandAcquisition = {
 // ── 데이터 품질 가드 결과: 주요 시계열 비정상 급락 경보 (2026-06-16 추가) ──
 // 빈 배열 = 모든 시계열 정상. 비어있지 않으면 해당 소스의 손상/집계기준 변동을 점검해야 한다.
 export type RealDataQualityWarning = { series: string; field: string; period: number; prevPeriod: number; changePct: number; message: string };
-export const realDataQualityWarnings: readonly RealDataQualityWarning[] = [];
+export const realDataQualityWarnings: readonly RealDataQualityWarning[] = [
+  {
+    "series": "체류자격 경제활동(방문취업(H-2))",
+    "field": "value",
+    "period": 2026,
+    "prevPeriod": 2025,
+    "changePct": -57.9,
+    "message": "체류자격 경제활동(방문취업(H-2)) 2026 'value' -57.9% (vs 2025) — 비정상 급락(데이터 손상/집계기준 변동 의심)"
+  }
+];
 
 export const realDataSummary = {
-  "generatedAt": "2026-12-20T19:54:30.830Z",
-  "dataQualityWarningCount": 0,
+  "generatedAt": "2026-12-21T22:55:06.347Z",
+  "dataQualityWarningCount": 1,
   "transformErrorCount": 0,
   "transformErrors": [],
   "retainedExportCount": 0,
@@ -348322,7 +348779,7 @@ export const realDataSummary = {
   "regionRowCount": 200,
   "apiStatusRowCount": 0,
   "apiRegionRowCount": 23635,
-  "apiEconActivityCount": 492,
+  "apiEconActivityCount": 546,
   "studentYearCount": 5,
   "universityCount": 584,
   "regionResidentCount": 0,
@@ -348333,71 +348790,71 @@ export const realDataSummary = {
   "apiParsedFiles": [
     {
       "source": "kosis_registered_foreigner_by_region",
-      "file": "kosis_registered_foreigner_by_region_2026-12-20.json",
+      "file": "kosis_registered_foreigner_by_region_2026-12-21.json",
       "produced": 5579
     },
     {
       "source": "kosis_registered_foreigner_sigungu_visa",
-      "file": "kosis_registered_foreigner_sigungu_visa_2026-12-20.json",
+      "file": "kosis_registered_foreigner_sigungu_visa_2026-12-21.json",
       "produced": 16832
     },
     {
       "source": "kosis_foreigner_economic_activity",
-      "file": "kosis_foreigner_economic_activity_2026-12-20.json",
-      "produced": 428
+      "file": "kosis_foreigner_economic_activity_2026-12-21.json",
+      "produced": 482
     },
     {
       "source": "kosis_foreign_student_nationality_visa",
-      "file": "kosis_foreign_student_nationality_visa_2026-12-20.json",
+      "file": "kosis_foreign_student_nationality_visa_2026-12-21.json",
       "produced": 0
     },
     {
       "source": "kosis_kedi_higher_edu_foreign_students",
-      "file": "kosis_kedi_higher_edu_foreign_students_2026-12-20.json",
+      "file": "kosis_kedi_higher_edu_foreign_students_2026-12-21.json",
       "produced": 1224
     },
     {
       "source": "kosis_eps_introduction_by_country",
-      "file": "kosis_eps_introduction_by_country_2026-12-20.json",
+      "file": "kosis_eps_introduction_by_country_2026-12-21.json",
       "produced": 0
     },
     {
       "source": "kosis_eps_introduction_by_industry",
-      "file": "kosis_eps_introduction_by_industry_2026-12-20.json",
+      "file": "kosis_eps_introduction_by_industry_2026-12-21.json",
       "produced": 64
     },
     {
       "source": "kosis_immigrant_wage_distribution",
-      "file": "kosis_immigrant_wage_distribution_2026-12-20.json",
+      "file": "kosis_immigrant_wage_distribution_2026-12-21.json",
       "produced": 0
     },
     {
       "source": "kosis_immigrant_contract_period",
-      "file": "kosis_immigrant_contract_period_2026-12-20.json",
+      "file": "kosis_immigrant_contract_period_2026-12-21.json",
       "produced": 0
     },
     {
       "source": "kosis_immigrant_employment_status",
-      "file": "kosis_immigrant_employment_status_2026-12-20.json",
+      "file": "kosis_immigrant_employment_status_2026-12-21.json",
       "produced": 0
     },
     {
       "source": "kosis_immigrant_employment_by_industry",
-      "file": "kosis_immigrant_employment_by_industry_2026-12-20.json",
+      "file": "kosis_immigrant_employment_by_industry_2026-12-21.json",
       "produced": 0
     },
     {
       "source": "kosis_immigrant_econ_activity_by_age",
-      "file": "kosis_immigrant_econ_activity_by_age_2026-12-20.json",
+      "file": "kosis_immigrant_econ_activity_by_age_2026-12-21.json",
       "produced": 0
     }
   ],
   "sourceFiles": {
-    "status": "/home/runner/work/foreign-resident-finance-dashboard/foreign-resident-finance-dashboard/data/raw/moj_foreign_resident_status_2024_2026-12-20.csv",
-    "stay": "/home/runner/work/foreign-resident-finance-dashboard/foreign-resident-finance-dashboard/data/raw/moj_foreign_stay_data_2024_2026-12-20.csv",
-    "student": "/home/runner/work/foreign-resident-finance-dashboard/foreign-resident-finance-dashboard/data/raw/moj_foreign_student_stay_2024_2026-12-20.csv",
-    "moeStudent": "/home/runner/work/foreign-resident-finance-dashboard/foreign-resident-finance-dashboard/data/raw/moe_foreign_student_latest_2026-12-20.csv",
-    "mois": "/home/runner/work/foreign-resident-finance-dashboard/foreign-resident-finance-dashboard/data/raw/mois_foreign_resident_region_file_2026-12-20.csv",
-    "monthly": "/home/runner/work/foreign-resident-finance-dashboard/foreign-resident-finance-dashboard/data/raw/moj_immigration_monthly_2024_2026-12-20.csv"
+    "status": "/home/runner/work/foreign-resident-finance-dashboard/foreign-resident-finance-dashboard/data/raw/moj_foreign_resident_status_2024_2026-12-21.csv",
+    "stay": "/home/runner/work/foreign-resident-finance-dashboard/foreign-resident-finance-dashboard/data/raw/moj_foreign_stay_data_2024_2026-12-21.csv",
+    "student": "/home/runner/work/foreign-resident-finance-dashboard/foreign-resident-finance-dashboard/data/raw/moj_foreign_student_stay_2024_2026-12-21.csv",
+    "moeStudent": "/home/runner/work/foreign-resident-finance-dashboard/foreign-resident-finance-dashboard/data/raw/moe_foreign_student_latest_2026-12-21.csv",
+    "mois": "/home/runner/work/foreign-resident-finance-dashboard/foreign-resident-finance-dashboard/data/raw/mois_foreign_resident_region_file_2026-12-21.csv",
+    "monthly": "/home/runner/work/foreign-resident-finance-dashboard/foreign-resident-finance-dashboard/data/raw/moj_immigration_monthly_2024_2026-12-21.csv"
   }
 } as const;
